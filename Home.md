@@ -1,0 +1,43 @@
+Welcome to the Laravue wiki!
+# Exploring and practicing Laravel.
+In this project I want to practice a bit and achieve following results:  
+1. - [x] Compiling into Laravel Blade engine an HTML+Bootstrap design template ([New UI from CreativTim](http://demos.creative-tim.com/now-ui-kit/index.html)) and make it work.
+        - [ ] compile the CSS resources using Laravel Mix
+        - [ ] compile JS resources using Laravel Mix 
+2. - [x] Follow instructions from [Traversy Media](https://youtu.be/4pc6cgisbKE) to make a simple laravel resource working.
+3. - [x] Follow instructions about [Full Stack Vue.js & Laravel](https://youtu.be/DJ6PD_jBtU0) and make it work the same way 
+        - [x] do a bit more, bring some Vue Modals, etc...
+        - [x] bring Bootstrap-Vue component and use it for modal
+        - [x] make everything look nice, in cards and controlled via nice modal
+4. - [ ] import FullCalendar wrapped in VUE and learn how to use it.
+5. - [ ] Add image to Github
+6. - [ ] Publish to VPS
+7. - [ ] Summarize hints and conclusions
+
+### this is how it looks 
+![alt text](https://github.com/LuckyGiga/Laravue/blob/master/scr1.jpg)
+### this is how article gets added
+![alt text](https://github.com/LuckyGiga/Laravue/blob/master/scr2.jpg)
+
+
+<p align="center"><img src="https://laravel.com/assets/img/components/logo-laravel.svg"></p>
+
+<p align="center">
+<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/d/total.svg" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/v/stable.svg" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
+</p>
+
+## About Laravel
+
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel attempts to take the pain out of development by easing common tasks used in the majority of web projects, such as:
+
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+
